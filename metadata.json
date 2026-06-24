@@ -1,0 +1,6 @@
+{
+  "name": "PlayStation Gaming House Administrator",
+  "description": "A comprehensive administrator dashboard for managing a PlayStation gaming house, featuring real-time station tracking, active timers, customer profiles, reservations, inventory management, employee shifts, billing, financial tracking, and analytical reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
